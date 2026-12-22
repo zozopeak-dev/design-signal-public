@@ -38,6 +38,14 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 لتعديل النصوص والتنسيق استخدم `index.html` و`en/index.html`. المشهد ثلاثي الأبعاد في `scene.js`. علامة ZoZoPeak موجودة أسفل صور المعاينة فقط، خارج صورة واجهة الموقع، ويظل إسناد القالب الأصلي في تذييل الصفحة.
 
+## Project explorer | تصفّح المشاريع
+
+Both original pages now have live project search, category filters, a count and an empty state with a clear action. Placeholder project buttons open a keyboard-accessible detail view; configured project URLs keep working as before. The mobile menu closes with Escape, and the resume chooser works with reduced motion. The styling uses the existing burgundy tokens. No personal details were added.
+
+في النسختين الإنجليزية والهولندية يمكن البحث عن المشاريع وتصفية الفئات ومعاينة التفاصيل. الروابط الفعلية وتفاصيل القالب التجريبية محفوظة، وإغلاق القائمة وزر السيرة الذاتية يعملان أيضاً عند تقليل الحركة.
+
+Browser checks: install `playwright-core` locally and run `CHROMIUM_PATH=/path/to/chrome node signal-projects.test.cjs`. Set `SCREENSHOT_DIR` to save real captures. The tests block external font and scene requests to verify the controls in offline fallback.
+
 ## Browser previews
 
 **Desktop dark / الكمبيوتر: الوضع الداكن**
